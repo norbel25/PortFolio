@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lebron James G. Miravalles — Software &amp; Web Developer</title>
+  <meta name="description" content="Lebron James G. Miravalles — 4th-year BSIT student at CSTC, TESDA WorldSkills Web Technologies Champion, and Software & Web Developer building web applications, Flutter PWAs, and .NET desktop apps." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/portfolio-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden-focusable">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container d-flex align-items-center justify-content-between gap-3 header-inner">
+      <a href="#top" class="brand-link" aria-label="Lebron James G. Miravalles — Home">
+        <span class="brand-mark" aria-hidden="true">LJM</span>
+        <span class="brand-name">L.J. MIRAVALLES</span>
+      </a>
+
+      <div class="header-right">
+        <nav class="desktop-nav d-none d-md-flex" aria-label="Primary">
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#credentials" class="nav-link">Skills &amp; Credentials</a>
+          <a href="#gallery" class="nav-link">Gallery</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <a
+          href="assets/docs/Lebron-James-Miravalles-Resume.pdf"
+          download="Lebron-James-Miravalles-Resume.pdf"
+          class="btn header-resume-btn d-none d-md-inline-flex"
+          data-resume-download
+        >
+          <span>Download Resume &darr;</span>
+        </a>
+
+        <button
+          type="button"
+          class="btn menu-toggle menu-toggle--header d-inline-flex d-md-none"
+          id="menu-open-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <dialog class="mobile-drawer" id="mobile-drawer" closedby="any" aria-label="Navigation menu">
+    <div>
+      <div class="mobile-drawer-top">
+        <span class="brand-name">L.J. MIRAVALLES</span>
+        <button
+          type="button"
+          class="btn menu-toggle"
+          id="menu-close-btn"
+          aria-label="Close navigation menu"
+          autofocus
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="mobile-nav-list" aria-label="Mobile navigation">
+        <a href="#projects" class="mobile-nav-link"><span>Projects</span><span class="mono">01</span></a>
+        <a href="#about" class="mobile-nav-link"><span>About</span><span class="mono">02</span></a>
+        <a href="#credentials" class="mobile-nav-link"><span>Skills &amp; Credentials</span><span class="mono">03</span></a>
+        <a href="#gallery" class="mobile-nav-link"><span>Gallery</span><span class="mono">04</span></a>
+        <a href="#contact" class="mobile-nav-link"><span>Contact</span><span class="mono">05</span></a>
+      </nav>
+
+      <div class="d-grid gap-2 mobile-drawer-actions">
+        <a
+          href="assets/docs/Lebron-James-Miravalles-Resume.pdf"
+          download="Lebron-James-Miravalles-Resume.pdf"
+          class="btn btn-primary"
+          data-resume-download
+        >
+          Download Resume (PDF) &darr;
+        </a>
+        <button type="button" class="btn btn-outline" data-resume-preview>Preview Resume</button>
+        <button type="button" class="btn btn-outline" data-github-trigger>GitHub &nearr;</button>
+      </div>
+    </div>
+
+    <div class="mono" style="font-size: 0.74rem; color: var(--ink-on-dark-sub);">
+      SARIAYA, QUEZON · OPEN FOR IT OJT
+    </div>
+  </dialog>
+
+  <main id="main-content" tabindex="-1">
+
+    <section class="hero-section" id="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-bg-glow"></div>
+        <div class="hero-bg-grid"></div>
+        <canvas class="hero-stars-canvas" id="hero-stars-canvas"></canvas>
+      </div>
+
+      <div class="container hero-content">
+        <div class="row align-items-center g-4 g-lg-5 hero-grid">
+          <div class="col-12 col-lg-7">
+            <p class="hero-eyebrow">BSIT 4th Year &middot; TESDA WorldSkills Champion &middot; Open for IT OJT</p>
+
+            <h1 class="hero-headline">
+              Software &amp; Web Developer <span class="serif-accent">building</span> software with purpose.
+            </h1>
+
+            <p class="hero-intro">
+              I'm Lebron James G. Miravalles, a 21-year-old BSIT student at CSTC and TESDA WorldSkills Web Technologies Champion. I develop full-stack web applications, Flutter mobile apps, and .NET desktop software focused on reliability and practical value.
+            </p>
+
+            <div class="d-flex flex-wrap gap-2 hero-actions">
+              <a href="#projects" class="btn btn-hero-primary">
+                <span>Explore Projects</span>
+                <span aria-hidden="true">&darr;</span>
+              </a>
+              <a
+                href="assets/docs/Lebron-James-Miravalles-Resume.pdf"
+                download="Lebron-James-Miravalles-Resume.pdf"
+                class="btn btn-hero-royal"
+                data-resume-download
+              >
+                <span>Download Resume</span>
+                <span aria-hidden="true">&darr;</span>
+              </a>
+              <button type="button" class="btn btn-hero-outline" data-resume-preview>
+                Preview Resume
+              </button>
+              <button type="button" class="btn btn-hero-outline" data-github-trigger>
+                GitHub &nearr;
+              </button>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-5 d-flex justify-content-center justify-content-lg-end">
+            <div class="portrait-card">
+              <div class="portrait-mat">
+                <div class="portrait-inner">
+                  <img
+                    src="assets/images/formal-portrait.jpg"
+                    alt="Formal portrait of Lebron James G. Miravalles"
+                    width="1024"
+                    height="1024"
+                    fetchpriority="high"
+                  />
+                </div>
+              </div>
+              <div class="portrait-footer">
+                <span>LEBRON JAMES G. MIRAVALLES</span>
+                <span class="portrait-footer-sub">SARIAYA, PH</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block section-block--paper" id="projects">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row align-items-start align-items-md-end justify-content-between gap-3 section-header-row">
+          <div>
+            <span class="section-kicker">01 / Featured Work</span>
+            <h2 class="section-title">Selected Projects</h2>
+            <p class="section-lead">
+              Click any project card to inspect its architecture, engineering breakdown, and competition photos.
+            </p>
+          </div>
+
+          <div class="d-flex flex-wrap align-items-center gap-2 filter-group" role="group" aria-label="Filter projects by category">
+            <button type="button" class="btn filter-btn" data-filter="all" aria-pressed="true">All [05]</button>
+            <button type="button" class="btn filter-btn" data-filter="Full-Stack" aria-pressed="false">Full-Stack [02]</button>
+            <button type="button" class="btn filter-btn" data-filter="IoT & Mobile" aria-pressed="false">IoT &amp; Mobile [01]</button>
+            <button type="button" class="btn filter-btn" data-filter="Client-Side" aria-pressed="false">Client-Side [01]</button>
+            <button type="button" class="btn filter-btn" data-filter="Desktop" aria-pressed="false">Desktop [01]</button>
+          </div>
+        </div>
+
+        <span class="visually-hidden" id="filter-status" role="status"></span>
+
+        <!-- rendered from js/portfolio-data.js -->
+        <div class="row g-4 projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <section class="section-block deferred-section" id="about">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-kicker">02 / Background</span>
+            <h2 class="section-title">About &amp; Core Strengths</h2>
+          </div>
+        </div>
+
+        <div class="row g-4 g-lg-5 align-items-stretch about-grid">
+          <div class="col-12 col-lg-6 d-flex">
+            <div class="about-card w-100">
+              <div class="about-copy">
+                <p>
+                  I'm a 21-year-old 4th-year BSIT student focused on building dependable full-stack web applications, offline-first mobile apps, and practical software tools for real engineering teams.
+                </p>
+                <p>
+                  Alongside application development, I actively build defensive security habits—parameterized SQL queries, Subresource Integrity (SRI), safe DOM manipulation, and Cisco Networking Academy cybersecurity training.
+                </p>
+                <p>
+                  My proudest project is <strong>MeatFuse</strong>: I pitched the proposal directly to our adviser and dean, led the capstone team, and solely built the IoT, YOLO computer vision, and Flutter PWA system—winning <strong>1st Place</strong> at the 2nd Quezon Province Agri-Fishery Research Forum and exhibiting at <strong>SM Megamall</strong>.
+                </p>
+              </div>
+
+              <div class="education-box">
+                <span class="edu-label">Education · 2023 – Present</span>
+                <div class="edu-degree">Bachelor of Science in Information Technology</div>
+                <div class="edu-school">College of Sciences, Technology and Communications, Inc. (CSTC), Sariaya, Quezon</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-6 d-flex flex-column">
+            <div class="row g-3 flex-grow-1 strengths-grid">
+              <div class="col-12 col-md-6 d-flex">
+                <div class="strength-card w-100">
+                  <span class="strength-num">01 /</span>
+                  <h3 class="strength-title">Composure Under Pressure</h3>
+                  <p class="strength-desc">
+                    Proven in 3-hour timed WorldSkills builds where database schemas, APIs, and interfaces must work cleanly on the first run.
+                  </p>
+                </div>
+              </div>
+              <div class="col-12 col-md-6 d-flex">
+                <div class="strength-card w-100">
+                  <span class="strength-num">02 /</span>
+                  <h3 class="strength-title">End-to-End Ownership</h3>
+                  <p class="strength-desc">
+                    Capable of taking a system from proposal through solo full-stack implementation, field evaluation, and public exhibition.
+                  </p>
+                </div>
+              </div>
+              <div class="col-12 col-md-6 d-flex">
+                <div class="strength-card w-100">
+                  <span class="strength-num">03 /</span>
+                  <h3 class="strength-title">Technical Resilience</h3>
+                  <p class="strength-desc">
+                    Comfortable debugging hardware sensors, SQL transactions, or unfamiliar frameworks until the software holds up reliably.
+                  </p>
+                </div>
+              </div>
+              <div class="col-12 col-md-6 d-flex">
+                <div class="strength-card w-100">
+                  <span class="strength-num">04 /</span>
+                  <h3 class="strength-title">Security-First Mindset</h3>
+                  <p class="strength-desc">
+                    Applying defensive coding early—prepared statements, SRI-verified scripts, safe DOM updates, and continuous cybersecurity study.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block section-block--paper deferred-section" id="credentials">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-kicker">03 / Qualifications</span>
+            <h2 class="section-title">Technical Skills &amp; Credentials</h2>
+          </div>
+        </div>
+
+        <div class="row g-3 g-md-4 spec-grid">
+          <div class="col-12 col-md-6 col-lg-3 d-flex">
+            <div class="spec-card w-100">
+              <div class="spec-header">
+                <span>Languages</span>
+                <span>01</span>
+              </div>
+              <ul class="spec-list">
+                <li>HTML5 / CSS3</li>
+                <li>JavaScript (ES6+)</li>
+                <li>PHP</li>
+                <li>C# / C++ / Java / VB.NET</li>
+                <li>Dart / Python / SQL</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3 d-flex">
+            <div class="spec-card w-100">
+              <div class="spec-header">
+                <span>Frameworks &amp; Platforms</span>
+                <span>02</span>
+              </div>
+              <ul class="spec-list">
+                <li>Flutter</li>
+                <li>Laravel</li>
+                <li>Node.js / Express.js</li>
+                <li>.NET Framework (WinForms)</li>
+                <li>PWA / Bootstrap</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3 d-flex">
+            <div class="spec-card w-100">
+              <div class="spec-header">
+                <span>Databases &amp; Cloud</span>
+                <span>03</span>
+              </div>
+              <ul class="spec-list">
+                <li>Firebase</li>
+                <li>MySQL</li>
+                <li>SQLite</li>
+                <li>SQL Server</li>
+                <li>Oracle DB</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3 d-flex">
+            <div class="spec-card w-100">
+              <div class="spec-header">
+                <span>Tools &amp; Hardware</span>
+                <span>04</span>
+              </div>
+              <ul class="spec-list">
+                <li>Git / GitHub</li>
+                <li>VS Code / Visual Studio</li>
+                <li>Android Studio / XAMPP</li>
+                <li>Orange Pi 5</li>
+                <li>IoT Sensors (MQ-136, MQ-137)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4 g-lg-5 credentials-grid">
+          <div class="col-12 col-lg-6">
+            <h3 class="ledger-heading">Awards &amp; Recognition (Newest First)</h3>
+            <div class="ledger-table">
+              <div class="ledger-row">
+                <div>
+                  <div class="ledger-main">1st Place — Research Paper Presentation (Digitalization &amp; Smart Agriculture)</div>
+                  <div class="ledger-sub">2nd Quezon Province Agri-Fishery Research Forum</div>
+                </div>
+                <div class="ledger-date">Nov 2026</div>
+              </div>
+              <div class="ledger-row">
+                <div>
+                  <div class="ledger-main">Champion (Gold Medalist) — Web Technologies</div>
+                  <div class="ledger-sub">TESDA WorldSkills Philippines – Quezon</div>
+                </div>
+                <div class="ledger-date">Mar 2026</div>
+              </div>
+              <div class="ledger-row">
+                <div>
+                  <div class="ledger-main">Champion — IT Quiz Bee</div>
+                  <div class="ledger-sub">ITSC 2026: IGNiTe, CSTC</div>
+                </div>
+                <div class="ledger-date">Feb 2026</div>
+              </div>
+              <div class="ledger-row">
+                <div>
+                  <div class="ledger-main">1st Runner-Up — ELEVATE IT Quiz Show</div>
+                  <div class="ledger-sub">ITSC 2025: ELEVATE, CSTC</div>
+                </div>
+                <div class="ledger-date">Feb 2025</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-6">
+            <h3 class="ledger-heading">Certifications &amp; Conferences</h3>
+            <div class="ledger-table">
+              <div class="ledger-row">
+                <div>
+                  <div class="ledger-main">Microsoft Azure AI Essentials: Workloads &amp; Machine Learning on Azure</div>
+                  <div class="ledger-sub">LinkedIn Learning</div>
+                </div>
+                <div class="ledger-date">Nov 2026</div>
+              </div>
+              <div class="ledger-row">
+                <div>
+                  <div class="ledger-main">Introduction to Cybersecurity</div>
+                  <div class="ledger-sub">Cisco Networking Academy</div>
+                </div>
+                <div class="ledger-date">Nov 2026</div>
+              </div>
+              <div class="ledger-row">
+                <div>
+                  <div class="ledger-main">Internet of Things Conference 2026 &amp; 1st AI Philippine Expo</div>
+                  <div class="ledger-sub">Packetworx &amp; Redwizard Event Tech, SM Megamall</div>
+                </div>
+                <div class="ledger-date">Nov 2026</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block deferred-section" id="gallery">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-kicker">04 / Field Notes</span>
+            <h2 class="section-title">Competitions &amp; Exhibitions</h2>
+          </div>
+        </div>
+
+        <div class="row g-4 gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="contact-band deferred-section" id="contact">
+    <div class="container">
+      <div class="contact-header">
+        <span class="contact-kicker">05 / CONTACT &amp; RESUME</span>
+        <h2 class="contact-headline">
+          Ready to contribute <span class="serif-accent">to your team.</span>
+        </h2>
+        <p class="contact-note">
+          Seeking an IT / Software Development On-the-Job Training (OJT) opportunity. Based in Sariaya, Quezon and ready to build, learn, and ship.
+        </p>
+      </div>
+
+      <div class="row g-3 contact-cards-grid">
+        <div class="col-12 col-md-6 d-flex">
+          <div class="contact-card w-100">
+            <div>
+              <span class="contact-card-label">Email</span>
+              <a href="mailto:lebronlebron2526@gmail.com" class="contact-card-value" id="contact-email">lebronlebron2526@gmail.com</a>
+            </div>
+            <div class="d-flex flex-wrap align-items-center gap-2 contact-card-actions">
+              <div class="copy-control">
+                <button type="button" class="btn dark-btn" data-copy-target="contact-email" aria-label="Copy email address">
+                  <span>Copy Email</span>
+                </button>
+                <span class="copy-status" role="status"></span>
+              </div>
+              <a href="mailto:lebronlebron2526@gmail.com?subject=IT%20OJT%20Opportunity" class="btn dark-btn dark-btn--accent">
+                Send Email &nearr;
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 d-flex">
+          <div class="contact-card w-100">
+            <div>
+              <span class="contact-card-label">Phone</span>
+              <a href="tel:09422794391" class="contact-card-value" id="contact-phone">09422794391</a>
+            </div>
+            <div class="d-flex flex-wrap align-items-center gap-2 contact-card-actions">
+              <div class="copy-control">
+                <button type="button" class="btn dark-btn" data-copy-target="contact-phone" aria-label="Copy phone number">
+                  <span>Copy Number</span>
+                </button>
+                <span class="copy-status" role="status"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 d-flex">
+          <div class="contact-card w-100">
+            <div>
+              <span class="contact-card-label">Resume (PDF)</span>
+              <span class="contact-card-value">Lebron-James-Miravalles-Resume.pdf</span>
+            </div>
+            <div class="d-flex flex-wrap align-items-center gap-2 contact-card-actions">
+              <button type="button" class="btn dark-btn" data-resume-preview>Preview Resume</button>
+              <a
+                href="assets/docs/Lebron-James-Miravalles-Resume.pdf"
+                download="Lebron-James-Miravalles-Resume.pdf"
+                class="btn dark-btn dark-btn--accent"
+                data-resume-download
+              >
+                <span>Download Resume &darr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 d-flex">
+          <div class="contact-card w-100">
+            <div>
+              <span class="contact-card-label">GitHub</span>
+              <a href="https://github.com/norbel25" target="_blank" rel="noopener noreferrer" class="contact-card-value" id="github-display-label">github.com/norbel25</a>
+            </div>
+            <div class="d-flex flex-wrap align-items-center gap-2 contact-card-actions">
+              <button type="button" class="btn dark-btn" data-github-trigger>Open GitHub &nearr;</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 colophon">
+        <span>&copy; 2026 Lebron James G. Miravalles</span>
+        <a href="#top" class="back-top-link">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Using native <dialog> instead of Bootstrap modal JS so there's zero extra overhead -->
+  <dialog class="app-modal" id="case-modal" closedby="any" aria-labelledby="modal-title">
+    <div class="modal-header">
+      <div>
+        <div class="modal-kicker" id="modal-kicker"></div>
+        <h1 class="modal-title" id="modal-title"></h1>
+        <div class="modal-role" id="modal-role"></div>
+      </div>
+      <button type="button" class="btn menu-toggle" id="modal-close-btn" aria-label="Close project details" autofocus>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="modal-body" id="modal-body"></div>
+
+    <div class="modal-footer">
+      <button type="button" class="btn modal-nav-btn" id="modal-prev-btn">&larr; Prev Project</button>
+      <span class="mono" id="modal-counter" style="font-size: 0.74rem; color: var(--ink-muted);">01 / 05</span>
+      <button type="button" class="btn modal-nav-btn" id="modal-next-btn">Next Project &rarr;</button>
+    </div>
+  </dialog>
+
+  <dialog class="app-modal" id="resume-modal" closedby="any" aria-labelledby="resume-modal-title">
+    <div class="modal-header">
+      <div>
+        <div class="modal-kicker">RESUME (PDF)</div>
+        <h1 class="modal-title" id="resume-modal-title">Lebron James G. Miravalles — Resume</h1>
+      </div>
+      <div class="d-flex align-items-center gap-2">
+        <a
+          href="assets/docs/Lebron-James-Miravalles-Resume.pdf"
+          download="Lebron-James-Miravalles-Resume.pdf"
+          class="btn header-resume-btn d-inline-flex"
+          data-resume-download
+        >
+          <span>Download PDF &darr;</span>
+        </a>
+        <button type="button" class="btn menu-toggle" id="resume-close-btn" aria-label="Close resume preview" autofocus>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <iframe
+      id="resume-frame"
+      class="resume-frame"
+      title="Lebron James G. Miravalles Resume PDF"
+      src="about:blank"
+    ></iframe>
+  </dialog>
+
+  <dialog class="lightbox" id="lightbox" closedby="any" aria-label="Photo viewer">
+    <div class="lightbox-top">
+      <span id="lightbox-fig">FIG. 02</span>
+      <button type="button" class="btn lightbox-btn" id="lightbox-close-btn" autofocus>[ ESC / CLOSE ]</button>
+    </div>
+    <div class="lightbox-stage">
+      <img id="lightbox-img" src="" alt="" />
+    </div>
+    <div class="lightbox-bottom">
+      <span id="lightbox-caption" style="font-size: 0.9rem; color: #FFFFFF;"></span>
+      <div class="d-flex gap-2">
+        <button type="button" class="btn lightbox-btn" id="lightbox-prev-btn">&larr; PREV</button>
+        <button type="button" class="btn lightbox-btn" id="lightbox-next-btn">NEXT &rarr;</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
