@@ -559,6 +559,28 @@ body {
   }
 }
 
+/* Use keyframes + backwards fill so elements inside content-visibility sections still animate cleanly from bottom */
+@keyframes scroll-reveal-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 26px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+html.has-reveal .reveal-item {
+  opacity: 0;
+}
+
+html.has-reveal .reveal-item.is-revealed {
+  opacity: 1;
+  animation: scroll-reveal-up 0.58s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  animation-delay: var(--reveal-delay, 0ms);
+}
+
 .section-block {
   padding-block: clamp(3.5rem, 6vw, 5.25rem);
   border-block-end: 1px solid var(--border-hairline);
@@ -1445,8 +1467,13 @@ dialog[open]::backdrop {
   .project-card--entering,
   .modal-body.is-swapping-next,
   .modal-body.is-swapping-prev,
-  .drawer-visual-stage .stage-media-in {
+  .drawer-visual-stage .stage-media-in,
+  html.has-reveal .reveal-item.is-revealed {
     animation: none;
+  }
+
+  html.has-reveal .reveal-item {
+    opacity: 1;
   }
 }
 

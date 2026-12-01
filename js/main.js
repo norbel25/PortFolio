@@ -862,6 +862,54 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const starfieldController = initHeroStarfield(heroEl, heroCanvas);
 
+  function initScrollReveal() {
+    if (!('IntersectionObserver' in window) || prefersReducedMotion?.matches) return;
+
+    const groups = [
+      { els: document.querySelectorAll('.section-header-row, .contact-header, .colophon'), staggerMs: 0 },
+      { els: document.querySelectorAll('#projects-grid > .col-12'), staggerMs: 70, mod: 2 },
+      { els: document.querySelectorAll('.about-card, .strengths-grid > .col-12'), staggerMs: 65, mod: 3 },
+      { els: document.querySelectorAll('.spec-grid > .col-12'), staggerMs: 65, mod: 4 },
+      { els: document.querySelectorAll('.credentials-grid > .col-12'), staggerMs: 80, mod: 2 },
+      { els: document.querySelectorAll('#gallery-grid > .col-12'), staggerMs: 70, mod: 2 },
+      { els: document.querySelectorAll('.contact-cards-grid > .col-12'), staggerMs: 65, mod: 2 }
+    ];
+
+    const targets = [];
+    groups.forEach(({ els, staggerMs, mod }) => {
+      els.forEach((el, idx) => {
+        el.classList.add('reveal-item');
+        if (staggerMs && mod) {
+          el.style.setProperty('--reveal-delay', `${(idx % mod) * staggerMs}ms`);
+        }
+        targets.push(el);
+      });
+    });
+
+    if (!targets.length) return;
+    document.documentElement.classList.add('has-reveal');
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting || entry.boundingClientRect.top <= window.innerHeight) {
+          entry.target.classList.add('is-revealed');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -36px 0px', threshold: 0.04 });
+
+    targets.forEach((el) => revealObserver.observe(el));
+
+    prefersReducedMotion?.addEventListener?.('change', (e) => {
+      if (e.matches) {
+        revealObserver.disconnect();
+        document.documentElement.classList.remove('has-reveal');
+      }
+    });
+  }
+
+  initScrollReveal();
+
   if ('IntersectionObserver' in window) {
     if (heroEl && starfieldController) {
       const heroObserver = new IntersectionObserver((entries) => {
