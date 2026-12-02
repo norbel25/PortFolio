@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="LJM monogram icon">
+  <defs>
+    <linearGradient id="ljm-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071436" />
+      <stop offset="100%" stop-color="#1238A0" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="12" fill="url(#ljm-bg)" />
+  <rect x="2.5" y="2.5" width="59" height="59" rx="10" fill="none" stroke="#1B4AE0" stroke-width="2" />
+  <rect x="9" y="13" width="46" height="2.2" fill="#1B4AE0" />
+  <rect x="9" y="48.8" width="46" height="2.2" fill="#1B4AE0" />
+  <!-- L -->
+  <path fill="#FFFFFF" d="M 9 20 H 13.5 V 39.5 H 20 V 44 H 9 Z" />
+  <!-- J -->
+  <path fill="#FFFFFF" d="M 23.5 20 H 34 V 44 H 23 V 36 H 27.2 V 39.8 H 29.5 V 24.2 H 23.5 Z" />
+  <!-- M -->
+  <path fill="#FFFFFF" d="M 38 44 V 20 H 42.5 L 46.5 28.5 L 50.5 20 H 55 V 44 H 50.8 V 28.8 L 46.5 37 L 42.2 28.8 V 44 Z" />
+</svg>
